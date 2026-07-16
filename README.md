@@ -9,6 +9,12 @@ The app reads every worksheet, stores embeddings locally on your computer, and u
 ![Dashboard](screenshots/1.png)
 
 
+---
+
+
+![Dashboard](screenshots/2.png)
+
+
 ## What you need
 
 - Python 3.10 or newer
