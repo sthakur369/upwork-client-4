@@ -19,7 +19,7 @@ The app reads every worksheet, stores embeddings locally on your computer, and u
 
 - Python 3.10 or newer
 - A Gemini API key
-- A public Google Spreadsheet (shared as **Anyone with the link - Viewer**)
+- A public Google Spreadsheet (shared as **Anyone with the link - Viewer**). I'm using this which i created for testing: [Google Sheet](https://docs.google.com/spreadsheets/d/1y4kM2jHWSOEuaNUJ0eg8zccY8GXZ-_ui3M4o1Zid-Es/edit?usp=sharing)
 - Internet access for the initial package/model download and Gemini requests
 
 ## 1. Get a Gemini API key
